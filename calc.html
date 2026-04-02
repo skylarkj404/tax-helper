@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="theme-color" content="#006747" />
+    <title>NDEJJE S.S.S.S TAX HELPER</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>NDEJJE S.S.S.S TAX HELPER</h1>
+
+      <nav class="nav_bar">
+        <a href="index.html"><button class="home">home</button></a>
+        <a href="info.html"><button class="home">about taxes</button></a>
+      </nav>
+
+      <p class="subtitle">Understand your taxes and optimize your budget.</p>
+
+      <div class="input-section">
+        <label>Select Country</label>
+        <select id="countrySelect">
+          <option value="Uganda">Uganda</option>
+        </select>
+        <label>Employee</label>
+        <input type="radio" id="employee" name="user" />
+
+        <label>Institution</label>
+        <input type="radio" id="institution" name="user" />
+
+        <label>Reverse Calculation</label>
+        <input type="checkbox" id="rev" />
+
+        <label>Annual Income (<span class="currency-label">UGX</span>)</label>
+        <input type="number" id="incomeInput" placeholder="Enter amount..." />
+      </div>
+
+      <div class="results-grid">
+        <div class="card tax-card">
+          <h3>Estimated Tax</h3>
+          <p>
+            <span class="currency-label">UGX</span>
+            <span id="taxOutput">0</span>
+          </p>
+        </div>
+        <div class="card pay-card">
+          <h3>Take-Home Pay</h3>
+          <p>
+            <span class="currency-label">UGX</span>
+            <span id="payOutput">0</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="info-box">
+        <h3>🛡️ Why you pay in <span id="countryName">Uganda</span>:</h3>
+        <p id="taxImportance">Select a country to see details.</p>
+        <hr />
+        <h3>💡 Optimization Tip:</h3>
+        <p id="taxTip">Tips will appear here.</p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
